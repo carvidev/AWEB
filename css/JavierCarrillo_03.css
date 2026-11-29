@@ -1,22 +1,55 @@
-/* Estos sonh los estilos de mi página */
+/*
+    CSS ejercicio 03
+    Javier Carrillo Pérez
+    28 Septiempre 2026
+*/
 
-h1, h2 {
-    color: white;
-    border: 6px;
-    border-radius: 6px;
+body {
+    background-color: aliceblue;
+    margin: 20px 100px 20px 100px;
 }
 
 h1 {
-    background-color: #008cff;
-    padding: 10px;
+    background-color: purple;
+    color: white;
+    border: solid 5px black;
+    border-radius: 25px;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Así estilamos un h2 que va justo después de un h1 */
+h1+h2 {
+    color: purple;
+    font-style: italic;
+    text-align: center;
+    margin-left: 0px;
 }
 
 h2 {
-    background-color: rgba(0, 68, 255, 85);
-    padding: 5px;
+    color: darkred;
+    margin-left: 20px;
 }
 
 p {
-    background-color: aquamarine;
+    font-family: Arial;
+    font-size: 20px;
+    color: #002244;
+    background-color: rgba(255, 255, 255, 0.7);
+    border: solid 2px black;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px 20px 10px 20px;
 }
 
+/* Así estilamos un span que es hijo directo de un p */
+p > span {
+    color: green;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+pre {
+    background-color: rgb(238, 238, 238);
+    padding: 10px;
+}

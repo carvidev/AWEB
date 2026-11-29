@@ -1,29 +1,57 @@
-*{
-    margin: 0;
+/*
+    CSS ejercicio 05
+    Javier Carrillo Pérez
+    6 Octubre 2026
+*/
+
+/* Reinicio de estilos */
+* {
+    margin: 0px;
     box-sizing: border-box;
 }
 
 .lineaNegra {
-    background-color: grey;
-    padding: 40px;
+    width: 800px;
+    height: 100px;
+    background-color: black;
+    padding: 35px 0px 0px 40px;
+    color: white;
 }
 
-.bolaAzul{background-color: blue;}
-.bolaAmarilla {background-color: yellow;}
-.bolaRoja {background-color: red;}
+/* Contenedor de las bolas */
+.bolas {
+    width: 800px;
+    overflow: auto;
+    margin: 25px 0px 25px 0px;
+}
 
+/* Todas las bolas flotan hacia la izquierda, una al lado de otra */
 .bolaAzul, .bolaAmarilla, .bolaRoja {
-    padding: 50px;
+    float: left;
+    width: 200px;
+    height: 200px;
     border-radius: 50%;
+    text-align: center;
+    padding-top: 90px;
+    color: white;
 }
 
-.bolas{
-    display: flex;
-    padding: 20px 0px;
-    justify-content: space-between;
+.bolaAzul {
+    background-color: blue;
+}
+
+.bolaAmarilla {
+    background-color: yellow;
+}
+
+.bolaRoja {
+    background-color: red;
 }
 
 .lineaVerde {
-    background-color: greenyellow;
-    padding: 40px;
+    width: 800px;
+    height: 100px;
+    background-color: green;
+    padding: 35px 0px 0px 40px;
+    color: white;
 }
