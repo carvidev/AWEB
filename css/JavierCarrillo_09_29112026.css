@@ -1,0 +1,77 @@
+/*
+    CSS ejercicio 9
+    Javier Carrillo Pérez
+    29 Noviembre 2026
+*/
+
+/* Reinicio de estilos */
+* {
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #d0e4fe;
+    font-family: Arial;
+}
+
+header {
+    background-color: #6a4fa8;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    text-shadow: 2px 2px 4px black;
+}
+
+/* Menú */
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+nav a:hover {
+    color: #ab99d6;
+}
+
+main {
+    background-color: white;
+    padding: 20px;
+    width: 900px;
+}
+
+article h2 {
+    color: #6a4fa8;
+    margin-bottom: 15px;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+section h3 {
+    color: rgb(65, 65, 65);
+    margin-bottom: 10px;
+}
+
+pre {
+    background-color: #eeeeee;
+    padding: 10px;
+}
+
+footer {
+    background-color: #6a4fa8;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

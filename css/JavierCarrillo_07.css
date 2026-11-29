@@ -1,3 +1,9 @@
+/*
+    CSS ejercicio 07
+    Javier Carrillo Pérez
+    3 Octubre 2026
+*/
+
 * {
     margin: 0;
     padding: 0;
@@ -42,16 +48,16 @@ ul {
     padding: 0px 0px 0px 65px;
 }
 
-.cpu {background-image: url(./Imágenes/cpu.webp);}
-.placa {background-image: url(./Imágenes/placa.webp);}
-.ram {background-image: url(./Imágenes/ram.jpg);}
-.caja {background-image: url(./Imágenes/caja.webp);}
-.refrigeracion {background-image: url(./Imágenes/refigeracion.webp);}
-.fuente {background-image: url(./Imágenes/fuente.webp);}
-.grafica {background-image: url(./Imágenes/grafica.webp);}
-.disco1 {background-image: url(./Imágenes/disco1.webp);}
-.disco2 {background-image: url(./Imágenes/disco2.webp);}
-.ventiladores {background-image: url(./Imágenes/ventiladores.webp);}
+.cpu {background-image: url(../Imágenes/cpu.webp);}
+.placa {background-image: url(../Imágenes/placa.webp);}
+.ram {background-image: url(../Imágenes/ram.jpg);}
+.caja {background-image: url(../Imágenes/caja.webp);}
+.refrigeracion {background-image: url(../Imágenes/refigeracion.webp);}
+.fuente {background-image: url(../Imágenes/fuente.webp);}
+.grafica {background-image: url(../Imágenes/grafica.webp);}
+.disco1 {background-image: url(../Imágenes/disco1.webp);}
+.disco2 {background-image: url(../Imágenes/disco2.webp);}
+.ventiladores {background-image: url(../Imágenes/ventiladores.webp);}
 
 /* Lista ordenada */
 .listaOrdenada {

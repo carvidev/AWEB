@@ -1,0 +1,164 @@
+/*
+    CSS ejercicio 06
+    Javier Carrillo Pérez
+    7 Octubre 2026
+*/
+
+/* Reinicio de estilos */
+* {
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    width: 900px;
+    background-color: #d0e4fe;
+    font-family: Arial;
+}
+
+/* Cabecera */
+header {
+    background-color: black;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    padding: 20px;
+    text-shadow: 2px 2px 4px purple;
+}
+
+h2 {
+    color:white;
+    padding: 10px;
+}
+.lateral h2{
+    color:black;
+    padding: 10px;
+}
+
+h3 {
+    padding: 10px;
+}
+
+/* Contenido */
+.cuerpo {
+    overflow: auto;
+}
+
+.lateral {
+    float: left;
+    width: 200px;
+}
+
+.contenido {
+    float: left;
+    width: 700px;
+    height: 300px;
+    padding: 20px;
+}
+
+.contenido h2 {
+    color: purple;
+    margin-bottom: 10px;
+}
+
+.contenido p {
+    margin-bottom: 10px;
+}
+
+/* Menú horizontal */
+.menu-horizontal {
+    background-color: purple;
+    text-align: center;
+}
+
+.menu-horizontal a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px 15px 25px;
+    text-shadow: 1px 1px 3px black;
+}
+
+.menu-horizontal a:hover {
+    background-color: black;
+}
+
+.menu-horizontal a:first-child {
+    border-radius: 0px 0px 0px 15px;
+}
+
+.menu-horizontal a:last-child {
+    border-radius: 0px 0px 15px 0px;
+}
+
+/* Menú vertical */
+.menu-vertical a {
+    display: block;
+    background-color: #364cf5;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin-left: 10px;
+    border-bottom: solid 2px white;
+}
+
+.menu-vertical a:nth-child(even) {
+    background-color: #2a3bc4;
+}
+
+.menu-vertical a:hover {
+    background-color: darkred;
+}
+
+.menu-vertical a:first-child {
+    border-radius: 15px 15px 0px 0px;
+}
+
+.menu-vertical a:last-child {
+    border-radius: 0px 0px 15px 15px;
+    border-bottom: none;
+}
+
+/* Menú flexbox */
+.menu-flex {
+    display: flex;
+    justify-content: space-around;
+    background-color: #333333;
+    padding: 10px;
+}
+
+.menu-flex a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+.menu-flex a:hover {
+    color: gold;
+    text-shadow: 2px 2px 4px black;
+}
+
+/* Menú grid */
+.menu-grid {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    text-align: center;
+    background-color: darkgreen;
+}
+
+.menu-grid a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    border: solid 1px white;
+}
+
+.menu-grid a:nth-child(3) {
+    background-color: green;
+}
+
+.menu-grid a:hover {
+    background-color: black;
+}

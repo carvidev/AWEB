@@ -25,7 +25,6 @@
     margin: 25px 0px 25px 0px;
 }
 
-/* Todas las bolas flotan hacia la izquierda, una al lado de otra */
 .bolaAzul, .bolaAmarilla, .bolaRoja {
     float: left;
     width: 200px;

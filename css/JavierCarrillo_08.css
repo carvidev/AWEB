@@ -1,5 +1,63 @@
+/*
+    CSS ejercicio 08
+    Javier Carrillo Pérez
+    22 Octubre 2026
+*/
+
+/* Reinicio de estilos */
 * {
-    margin: 0;
+    margin: 0px;
     box-sizing: border-box;
+}
+
+body {
+    width: 900px;
+    background-color: #15151e;
+    color: white;
+    font-family: Arial;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    border-bottom: solid 5px red;
+}
+
+h1 {
+    text-shadow: 2px 2px 4px red;
+}
+
+header p {
+    color: gainsboro;
+    margin-top: 10px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 20px;
+}
+
+.galeria img {
+    width: 260px;
+    height: 180px;
+    object-fit: cover;
+    margin: 10px;
+    border: solid 3px red;
+    border-radius: 15px;
+    filter: grayscale(100%); /* Filtro en blanco y negro */
+    transition: 0.4s;
+}
+
+/* Efectos hover */
+.galeria img:hover {
+    filter: grayscale(0%) brightness(1.2); /* pasa a color y se ilumina */
+    transform: rotate(-4deg) scale(1.1); /* gira un poco y crece */
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    border-top: solid 5px #e10600;
 }
 
