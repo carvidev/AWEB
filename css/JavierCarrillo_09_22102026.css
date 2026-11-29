@@ -1,7 +1,7 @@
 /*
     CSS ejercicio 9
     Javier Carrillo Pérez
-    29 Noviembre 2026
+    22 Octubre 2026
 */
 
 /* Reinicio de estilos */
@@ -10,16 +10,27 @@
     box-sizing: border-box;
 }
 
+/* Tamaños REM del ejercicio 12 del diario de trabajo */
+html{
+  font-size: 62.5%; /* Necesario para que 1rem equivalga a 10 píxeles */
+
+    h1 { font-size: 3.2rem; }
+    h2 { font-size: 2.4rem; }
+    h3 { font-size: 2rem; }
+    p { font-size: 1.6rem; }
+    a { font-size: 1.6rem; }
+}
+
 body {
     background-color: #d0e4fe;
-    font-family: Arial;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
 header {
     background-color: #6a4fa8;
     color: white;
     text-align: center;
-    padding: 25px;
+    padding: 2.5rem;
 }
 
 header h1 {
@@ -31,13 +42,13 @@ nav {
     display: flex;
     justify-content: space-around;
     background-color: black;
-    padding: 10px;
+    padding: 1rem;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    padding: 10px;
+    padding: 1rem;
 }
 
 nav a:hover {
@@ -46,32 +57,33 @@ nav a:hover {
 
 main {
     background-color: white;
-    padding: 20px;
-    width: 900px;
+    padding: 2rem;
+    width: 90rem;
 }
 
 article h2 {
     color: #6a4fa8;
-    margin-bottom: 15px;
+    margin-bottom: 1.5rem;
 }
 
 section {
-    margin-bottom: 20px;
+    margin-bottom: 2rem;
 }
 
 section h3 {
     color: rgb(65, 65, 65);
-    margin-bottom: 10px;
+    margin-bottom: 1rem;
 }
 
 pre {
     background-color: #eeeeee;
-    padding: 10px;
+    padding: 1rem;
+    font-size: 1.4rem;
 }
 
 footer {
     background-color: #6a4fa8;
     color: white;
     text-align: center;
-    padding: 15px;
+    padding: 1rem;
 }
