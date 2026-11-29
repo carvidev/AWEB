@@ -22,13 +22,13 @@ body {
     rgb(230, 255, 88) 100%);
     max-width: 1000px;
     margin: 0 auto;
-    cursor: url(./Imágenes/cursor.cur), auto;
+    cursor: url(../Imágenes/cursor.cur), auto;
 }
 
 .sobre-nosotros {
     border: 3px solid black;
     background-image: linear-gradient(to right, transparent 50%, #037bc0 50%, #037bc0 100%),
-    url(./Imágenes/mueble1.jpg);
+    url(../Imágenes/mueble1.jpg);
     background-size: 100%, 100rem;
     padding: 8rem 0;
     background-repeat: no-repeat;

@@ -26,7 +26,7 @@ body {
 
 h1 {
     text-align: center;
-    margin-top: 20px;
+    margin-top: 2rem;
     color: azure;
     text-shadow: black 1px 1px 2px;
 }
@@ -35,7 +35,7 @@ h1 {
     display: flex;
     justify-content: space-around;
     width: 80%;
-    margin: 20px auto;
+    margin: 2rem auto;
     overflow: hidden;
     border-top: 2px black solid;
 }
@@ -44,7 +44,7 @@ h1 {
     text-decoration: none;
     background-color: beige;
     color: black;
-    padding: 20px;
+    padding: 2rem;
     text-align: center;
     flex-grow: 1;
 }
@@ -58,7 +58,7 @@ h1 {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     width: 80%;
-    margin: 20px auto;
+    margin: 2rem auto;
     overflow: hidden;
     border-top: 2px black solid;
 }
@@ -67,7 +67,7 @@ h1 {
     text-decoration: none;
     background-color: beige;
     color: black;
-    padding: 20px;
+    padding: 2rem;
     text-align: center;
     flex-grow: 1;
 }
@@ -78,11 +78,11 @@ h1 {
 }
 
 .menuFlex a:first-child, .menuGrid a:first-child {
-    border-bottom-left-radius: 20px;
+    border-bottom-left-radius: 2rem;
 }
 
 .menuFlex a:last-child, .menuGrid a:last-child {
-    border-bottom-right-radius: 20px;
+    border-bottom-right-radius: 2rem;
 }
 
 .menuFlex a:nth-child(2), .menuGrid a:nth-child(2) {

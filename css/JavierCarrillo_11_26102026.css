@@ -1,0 +1,115 @@
+/*
+    CSS ejercicio 11
+    Javier Carrillo Pérez
+    26 Octubre 2026
+*/
+
+/* Fuente descargada */
+@font-face {
+    font-family: "Jersey";
+    src: url(../fonts/jersey_m54.ttf);
+}
+
+/* Reinicio de estilos */
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;   /* 1rem = 10px */
+}
+
+/* Fuente del texto */
+body {
+    font-size: 1.6rem;
+    background-color:aliceblue;
+    font-family: 'Roboto', sans-serif;
+}
+
+main{
+    width: 90rem;
+    margin: 0 auto;
+}
+
+/* Fuente de los títulos */
+h1 {
+    font-size: 3.2rem;
+    font-family: 'Oswald', sans-serif;
+}
+
+h2 {
+    font-size: 2.4rem;
+    font-family: 'Oswald', sans-serif;
+}
+
+h3 {
+    font-size: 2rem;
+    font-family: 'Oswald', sans-serif;
+}
+
+header {
+    background-color: #6a4fa8;
+    color: white;
+    text-align: center;
+    padding: 2.5rem;
+}
+
+header h1 {
+    text-shadow: 0.2rem 0.2rem 0.4rem black;
+}
+
+/* Menú con flexbox y su propia fuente */
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    padding: 1rem;
+}
+
+nav a {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 1.2rem;
+    color: white;
+    text-decoration: none;
+    padding: 1rem;
+}
+
+nav a:hover {
+    color:#6a4fa8;
+}
+
+main {
+    background-color: white;
+    padding: 2rem;
+}
+
+article h2 {
+    color: #6a4fa8;
+    margin-bottom: 1.5rem;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+section h3 {
+    color: rgb(66, 66, 66);
+    margin-bottom: 1rem;
+}
+
+/* Fuente descargada */
+.offline {
+    font-family: "Jersey", serif;
+    font-size: 2.4rem;
+    background-color: #eeeeee;
+    padding: 1rem;
+}
+
+footer {
+    background-color: #6a4fa8;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}

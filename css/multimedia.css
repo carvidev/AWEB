@@ -48,12 +48,12 @@ video, iframe {
 /* Fuentes de texto */
 @font-face {
     font-family: "jersey";
-    src: url(./fonts/jersey_m54.ttf);
+    src: url(../fonts/jersey_m54.ttf);
 }
 
 @font-face {
     font-family: "arista";
-    src: url(./fonts/arista.ttf);
+    src: url(../fonts/arista.ttf);
 }
 
 h1 {

@@ -22,7 +22,7 @@ html{
 }
 
 body {
-    width: 900px;
+    width: 90rem;
     background-color: #15151e;
     color: white;
     font-family: Arial;
@@ -30,7 +30,7 @@ body {
 
 header {
     text-align: center;
-    padding: 25px;
+    padding: 2.5rem;
     border-bottom: solid 5px red;
 }
 
@@ -40,22 +40,22 @@ h1 {
 
 header p {
     color: gainsboro;
-    margin-top: 10px;
+    margin-top: 1rem;
 }
 
 .galeria {
     display: grid;
     grid-template-columns: auto auto auto;
-    padding: 20px;
+    padding: 2rem;
 }
 
 .galeria img {
-    width: 260px;
-    height: 180px;
+    width: 26rem;
+    height: 18rem;
     object-fit: cover;
-    margin: 10px;
+    margin: 1rem;
     border: solid 3px red;
-    border-radius: 15px;
+    border-radius: 1.5rem;
     filter: grayscale(100%); /* Filtro en blanco y negro */
     transition: 0.4s;
 }
@@ -68,7 +68,7 @@ header p {
 
 footer {
     text-align: center;
-    padding: 15px;
+    padding: 1.5rem;
     border-top: solid 5px #e10600;
 }
 

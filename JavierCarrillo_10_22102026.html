@@ -1,47 +1,58 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <title>Curso de HTML y CSS</title>
-    <link rel="stylesheet" type="text/css" href="css/JavierCarrillo_09_22102026.css">
+    <link rel="stylesheet" type="text/css" href="css/JavierCarrillo_10_22102026.css">
 </head>
+
 <body>
     <header>
         <h1>Curso de HTML y CSS</h1>
-        <p>Aprende HTML desde los fundamentos</p>
+        <p>Vídeos, audio y mapas en tu página web</p>
     </header>
 
-    <nav>
-        <a href="#">Inicio</a>
-        <a href="#">Introducción</a>
-        <a href="#">Etiquetas</a>
-        <a href="#">Enlaces</a>
-    </nav>
-
     <main>
-        <article>
-            <h2>Introducción a HTML</h2>
+        <section>
+            <h2>Audio de fondo</h2>
+            <p>Música para acompañar el estudio. Si no suena sola, pulsa el botón de reproducir.</p>
+            <audio loop autoplay controls>
+                <source src="Audio/for The Birds - (Sound design remake).mp3" type="audio/mpeg">
+                Tu navegador no es capaz de reproducir este audio
+            </audio>
+        </section>
 
-            <section>
-                <h3>¿Qué es HTML?</h3>
-                <p>
-                    HTML son las siglas de Hyper Text Markup Language, el lenguaje
-                    de hipertexto con el que se escriben y diseñan las páginas web.
-                </p>
-            </section>
+        <section>
+            <h2>Vídeo propio</h2>
+            <p>Un vídeo de introducción guardado en nuestra carpeta.</p>
+            <video loop autoplay controls muted>
+                <source src="Video/video-en-local.mp4" type="video/mp4">
+                Tu navegador no es capaz de reproducir este vídeo
+            </video>
+        </section>
 
-            <section>
-                <h3>Tu primera etiqueta</h3>
-                <p>Un título grande se escribe así:</p>
-                <pre>&lt;h1&gt;Hola mundo&lt;/h1&gt;</pre>
-            </section>
+        <section>
+            <h2>Vídeo de YouTube</h2>
+            <p>Un vídeo online insertado con la etiqueta iframe.</p>
+            <iframe src="https://www.youtube.com/embed/t-scHKetq7I?si=wuKFWzb9ush220y1""
+                    title=" Vídeo de YouTube sobre HTML"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+        </section>
 
-            
-        </article>
+        <section>
+            <h2>¿Dónde se imparte el curso?</h2>
+            <p>Un mapa de Google insertado con otro iframe.</p>
+            <iframe class="mapa"
+                src="https://maps.google.com/maps?q=IES%20Cura%20Valera%20Hu%C3%A9rcal-Overa&amp;output=embed"
+                title="Mapa del instituto"></iframe>
+        </section>
     </main>
 
     <footer>
         <p>Curso de HTML y CSS</p>
     </footer>
 </body>
+
 </html>

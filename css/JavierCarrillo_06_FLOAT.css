@@ -32,7 +32,7 @@ html{
     float: left;
     width: 25%;
     text-align: center;
-    padding: 20px;
+    padding: 2rem;
 }
 
 .menuH a:hover {
@@ -51,7 +51,7 @@ html{
     background-color: black;
     color: white;
     text-decoration: none;
-    padding: 20px;
+    padding: 2rem;
     display: block;
 }
 

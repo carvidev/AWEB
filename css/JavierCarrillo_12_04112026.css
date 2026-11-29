@@ -1,0 +1,156 @@
+/*
+    CSS ejercicio 11
+    Javier Carrillo Pérez
+    26 Octubre 2026
+*/
+
+/* Reinicio de estilos */
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;   /* 1rem = 10px */
+}
+
+/* Cursor de toda la página */
+body {
+    font-size: 1.6rem;
+    background-color: #d0e4fe;
+    font-family: Arial;
+    cursor: url('../Imágenes/cursor.cur'), auto;
+}
+
+main {
+    width: 90rem;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 3.2rem;
+}
+
+h2 {
+    font-size: 2.4rem;
+}
+
+h3 {
+    font-size: 2rem;
+}
+
+header {
+    background-color: #6a4fa8;
+    color: white;
+    text-align: center;
+    padding: 2.5rem;
+}
+
+header h1 {
+    text-shadow: 0.2rem 0.2rem 0.4rem black;
+    cursor: help;
+}
+
+.banda {
+    background-image: linear-gradient(to right, transparent 50%, #6a4fa8 50%, #6a4fa8 100%),
+                      url(../Imágenes/ss1.webp);
+    background-size: 100%, 90rem;   /* 1.º degradado, 2.º imagen */
+    background-repeat: no-repeat;
+    background-position: left center;
+    padding: 8rem 0;
+    margin: 2rem 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* Cursor 3: lupa */
+    cursor: zoom-in;
+}
+
+.banda h2 {
+    grid-column: 2/3;
+    text-align: center;
+    color: white;
+}
+
+main {
+    background-color: white;
+    padding: 2rem;
+}
+
+main section {
+    margin-bottom: 3rem;
+}
+
+main section h2 {
+    color: #6a4fa8;
+    margin-bottom: 1.5rem;
+}
+
+main section p {
+    margin-bottom: 1rem;
+}
+
+/* Cajas con sombra */
+.cajas {
+    display: flex;
+    justify-content: space-around;
+}
+
+.caja {
+    width: 30rem;
+    height: 12rem;
+    padding-top: 4.5rem;
+    text-align: center;
+    cursor: pointer;
+}
+
+.caja1 {
+    background-color: #ffe08a;
+    box-shadow: -0.5rem 0.5rem 0.5rem black;
+}
+
+.caja2 {
+    background-color: #b9e4ff;
+    box-shadow: 1rem 1rem 1.5rem #6a4fa8;
+}
+
+/* Títulos con sombra */
+.titulo1 {
+    color: #1f3fbf;
+    text-shadow: 0.2rem 0.2rem 0.4rem blue;
+    margin-bottom: 1.5rem;
+}
+
+.titulo2 {
+    color: darkred;
+    text-shadow: -0.3rem 0.3rem 0.3rem gray;
+}
+
+/* Degradados */
+.degradado {
+    height: 10rem;
+    margin-bottom: 2rem;
+}
+
+.lineal1 {
+    background-image: linear-gradient(to left, green, white, black);
+    cursor: crosshair;
+}
+
+.lineal2 {
+    background: linear-gradient(to right, red 20%, orange 20% 40%, yellow 40% 60%, green 60% 80%, blue 80%);
+}
+
+.radial1 {
+    background-image: radial-gradient(orange, white);
+}
+
+.radial2 {
+    background-image: radial-gradient(#6a4fa8, black);
+}
+
+footer {
+    background-color: #6a4fa8;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}

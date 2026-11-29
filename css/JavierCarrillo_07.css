@@ -28,14 +28,14 @@ body {
 header {
     text-align: center;
     background-color: orangered;
-    padding: 10px;
+    padding: 1rem;
     color: white
 }
 
 section {
-    padding: 20px;
-    margin: 20px;
-    border-radius: 10px;
+    padding: 2rem;
+    margin: 2rem;
+    border-radius: 1rem;
     box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.25);
 }
 
@@ -45,17 +45,17 @@ section {
 }
 
 ul {
-    margin-top: 20px;
-    line-height: 50px;
+    margin-top: 2rem;
+    line-height: 5rem;
 }
 
 .cpu, .placa, .ram, .caja, .refrigeracion, .fuente, .grafica, .disco1, .disco2, .ventiladores {
     list-style-type: none;
-    background-size: 50px;
+    background-size: 5rem;
     background-repeat: no-repeat;
     background-position: left center;
     background-position-x: -5px;
-    padding: 0px 0px 0px 65px;
+    padding: 0 0 0 6.5rem;
 }
 
 .cpu {background-image: url(../Imágenes/cpu.webp);}
@@ -76,13 +76,13 @@ ul {
 }
 
 ol {
-    margin-top: 20px;
-    padding-left: 25px;
-    line-height: 20px;
+    margin-top: 2rem;
+    padding-left: 2.5rem;
+    line-height: 2rem;
     font-weight: 600;
 
     ol {
-        padding-bottom: 10px;
+        padding-bottom: 1rem;
         font-weight: 400;
         list-style-type: circle;
     }
@@ -95,6 +95,6 @@ ol {
 }
 
 dt {
-    margin-top: 20px;
+    margin-top: 2rem;
     font-weight: 600;
 }

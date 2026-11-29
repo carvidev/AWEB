@@ -17,16 +17,16 @@ html{
 
 body {
     background-color: aliceblue;
-    margin: 20px 100px 20px 100px;
+    margin: 2rem 10rem 2rem 10rem;
 }
 
 h1 {
     background-color: purple;
     color: white;
     border: solid 5px black;
-    border-radius: 25px;
+    border-radius: 2.5rem;
     text-align: center;
-    padding: 15px;
+    padding: 1.5rem;
 }
 
 /* Así estilamos un h2 que va justo después de un h1 */
@@ -34,12 +34,12 @@ h1+h2 {
     color: purple;
     font-style: italic;
     text-align: center;
-    margin-left: 0px;
+    margin-left: 0;
 }
 
 h2 {
     color: darkred;
-    margin-left: 20px;
+    margin-left: 2rem;
 }
 
 p {
@@ -47,9 +47,9 @@ p {
     color: #002244;
     background-color: rgba(255, 255, 255, 0.7);
     border: solid 2px black;
-    border-radius: 10px;
-    padding: 15px;
-    margin: 10px 20px 10px 20px;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    margin: 1rem 2rem 1rem 2rem;
 }
 
 /* Así estilamos un span que es hijo directo de un p */
@@ -61,7 +61,7 @@ p > span {
 
 pre {
     background-color: rgb(238, 238, 238);
-    padding: 10px;
+    padding: 1rem;
     font-size: 1.4rem;
 }
 
@@ -69,15 +69,15 @@ pre {
 nav {
     background-color: black;
     text-align: center;
-    padding: 10px;
-    border-radius: 10px;
-    margin-bottom: 10px;
+    padding: 1rem;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    padding: 10px 15px 10px 15px;
+    padding: 1rem 1.5rem 1rem 1.5rem;
 }
 
 /* Así estilamos un nav que va después de otro */
@@ -87,8 +87,8 @@ nav + nav {
 
 /* Imágenes */
 img {
-    border-radius: 15px;
-    margin: 10px 20px 10px 20px;
+    border-radius: 1.5rem;
+    margin: 1rem 2rem 1rem 2rem;
     width: 100%;
 }
 
