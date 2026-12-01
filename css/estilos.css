@@ -68,7 +68,7 @@ nav a:hover {
 
 section h2 {
     text-align: center;
-    margin: 1.5rem;
+    margin-top: 1rem;
 }
 
 .contenido > p {
@@ -91,11 +91,10 @@ section h2 {
 
 .ejercicio h3 {
     color: #34495e;
-    margin-bottom: 1rem;
 }
 
 .ejercicio p {
-    margin-bottom: 2rem;
+    margin: 1rem 0;
 }
 
 .ejercicio a {
@@ -104,11 +103,13 @@ section h2 {
     text-decoration: none;
     padding: 1rem;
     border-radius: 0.6rem;
+    border: 2px solid #34495e;
 }
 
 .ejercicio a:hover {
-    background-color: #e0a84f;
-    color: black;
+    background-color: white;
+    color: #34495e;
+    border: 2px solid #34495e;
 }
 
 .ejercicio:hover {
