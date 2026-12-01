@@ -63,6 +63,8 @@ header h1 {
     grid-template-columns: repeat(2, 1fr);
     /* Cursor 3: lupa */
     cursor: zoom-in;
+    width: 90%;
+    margin: 2rem auto;
 }
 
 .banda h2 {
