@@ -1,0 +1,140 @@
+/*
+    CSS ejercicio 20
+    Javier Carrillo Pérez
+    29 Noviembre 2026
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;   /* 1rem = 10px */
+}
+
+
+body {
+    width: 90rem;
+    margin: 0 auto;
+    font-size: 1.6rem;
+    background-color: #d0e4fe;
+    font-family: Arial;
+}
+
+h1 {
+    font-size: 4rem;
+}
+
+h2 {
+    font-size: 3rem;
+}
+
+header {
+    background-color: #6a4fa8;
+    color: white;
+    text-align: center;
+    padding: 2.5rem;
+}
+
+header h1 {
+    text-shadow: 0.2rem 0.2rem 0.4rem black;
+}
+
+.cohete {
+    display: inline-block;   /* hace falta para que se pueda girar */
+    animation: gira 3s linear infinite;
+}
+
+@keyframes gira {
+    0% {
+        transform: rotate(0);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+main {
+    background-color: white;
+    padding: 2rem;
+}
+
+section {
+    margin-bottom: 3rem;
+}
+
+section h2 {
+    color: #6a4fa8;
+    margin-bottom: 1.5rem;
+}
+
+section p {
+    margin-bottom: 1rem;
+}
+
+.zona {
+    background-color: #ffe08a;
+    padding: 2rem;
+    border-radius: 1rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    cursor: pointer;
+}
+
+.zona:hover {
+    background-color: #ffd04a;
+}
+
+.foto {
+    width: 40rem;
+    border: 0.3rem solid #6a4fa8;
+    border-radius: 1rem;
+    margin-top: 1rem;
+}
+
+/*  Botones  */
+button {
+    background-color: #6a4fa8;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    font-size: 1.6rem;
+    margin-right: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkred;
+}
+
+input {
+    padding: 1rem;
+    font-size: 1.6rem;
+    border: 0.2rem solid #6a4fa8;
+    border-radius: 1rem;
+    margin-right: 1rem;
+}
+
+.mensaje {
+    font-weight: bold;
+    color: darkred;
+    margin-top: 1.5rem;
+}
+
+footer {
+    background-color: #6a4fa8;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+/*  Media query */
+@media (max-width: 900px) {
+    body {
+        width: 100%;
+    }
+}

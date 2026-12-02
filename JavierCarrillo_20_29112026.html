@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de HTML</title>
+    <link rel="stylesheet" type="text/css" href="css/JavierCarrillo_20_29112026.css">
+</head>
+<body>
+    <header>
+        <h1><span class="cohete">🚀</span> Curso de HTML y CSS</h1>
+        <p>Manipulando el DOM con JavaScript</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>1. Mostrar y ocultar una imagen</h2>
+
+            <p>Con <b>onmouseover</b> y <b>onmouseout</b>: pasa el ratón por la caja amarilla.</p>
+            <div class="zona" onmouseover="Mostrar()" onmouseout="Ocultar()">
+                Pasa el ratón por aquí
+            </div>
+
+            <p>Con <b>onclick</b>: usa los botones.</p>
+            <button onclick="Mostrar()">Mostrar imagen</button>
+            <button onclick="Ocultar()">Ocultar imagen</button>
+
+            <img id="imagen" class="foto" src="Imágenes/Mundial/españa.jpg"
+                 alt="Imagen del curso de HTML" style="display:none;">
+        </section>
+
+        <section>
+            <h2>2. Adivina el número</h2>
+            <p>Tengo un número entre 1 y 100. ¿Puedes adivinarlo?</p>
+
+            <label for="numero">Tu número:</label>
+            <input type="number" id="numero" name="numero" min="1" max="100" placeholder="Del 1 al 100">
+            <button onclick="Verificar()">Verificar</button>
+            <button onclick="JugarDeNuevo()">Jugar de nuevo</button>
+
+            <p id="mensaje" class="mensaje"></p>
+            <p>Intentos: <span id="intentos">0</span></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Curso HTML y CSS</p>
+    </footer>
+
+    <script>
+        // Mostrar y ocultar 
+        function Mostrar() {
+            var elemento = document.getElementById("imagen");
+            elemento.style.display = "block";
+        }
+
+        function Ocultar() {
+            var elemento = document.getElementById("imagen");
+            elemento.style.display = "none";
+        }
+
+        // Adivina el número
+        var secreto = Math.floor(Math.random() * 100) + 1;
+        var intentos = 0;
+
+        function Verificar() {
+            var campo = document.getElementById("numero");
+            var mensaje = document.getElementById("mensaje");
+            var numero = parseInt(campo.value);
+
+            if (isNaN(numero) || numero < 1 || numero > 100) {
+                mensaje.textContent = "Escribe un número entre 1 y 100.";
+                return;
+            }
+
+            intentos = intentos + 1;
+            document.getElementById("intentos").textContent = intentos;
+
+            if (numero === secreto) {
+                mensaje.textContent = "🎉 ¡Correcto! Lo has adivinado en " + intentos + " intentos.";
+            } else if (numero < secreto) {
+                mensaje.textContent = "El número es MAYOR que " + numero + ".";
+            } else {
+                mensaje.textContent = "El número es MENOR que " + numero + ".";
+            }
+        }
+
+        function JugarDeNuevo() {
+            secreto = Math.floor(Math.random() * 100) + 1;
+            intentos = 0;
+            document.getElementById("intentos").textContent = 0;
+            document.getElementById("mensaje").textContent = "";
+            document.getElementById("numero").value = "";
+        }
+    </script>
+</body>
+</html>
